@@ -12,7 +12,7 @@ import requests
 TARGET_MOOD_SCORE = 0.4
 MAX_RETRIES = 5
 
-GEMINI_API_KEY = "AIzaSyCGSdksLMM0XIn5dWzaVLVlzi4RlYQxZbI"
+GEMINI_API_KEY = "GEMINI_APIKEY"
 MODEL_NAME = 'gemini-2.5-flash-preview-09-2025'
 API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL_NAME}:generateContent?key={GEMINI_API_KEY}"
 
@@ -239,3 +239,4 @@ if __name__ == "__main__":
         print(f"[ACTION]: {response_action}")
         print(f"[RESPONSE]: {agent_response}")
         print("=" * 60)
+
